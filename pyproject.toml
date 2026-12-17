@@ -1,0 +1,19 @@
+[project]
+name = "hospital-ai-assistant"
+version = "1.0.0"
+description = "Hospital AI Assistant — production-style healthcare appointment platform (FastAPI + Streamlit + ChromaDB)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"
+markers = [
+    "integration: tests that exercise heavier integrations (e.g. ChromaDB persistence)",
+]
+
+[tool.coverage.run]
+source = ["backend"]
+omit = ["*/tests/*", "*/__pycache__/*"]

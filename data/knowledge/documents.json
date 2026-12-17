@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "description": "Approved hospital knowledge base for the Hospital AI Assistant demo. ALL hospital-specific content below is clearly documented SAMPLE/DEMO content for a fictional hospital (CityCare Multispeciality Hospital). It is not copied from, and does not represent, any real healthcare institution. Public-reference documents cite their source URL. No private or patient data is stored here.",
+    "maintainer": "project-owner",
+    "last_reviewed": "2026-12-17"
+  },
+  "documents": [
+    {
+      "title": "Departments & Services Overview",
+      "slug": "departments-overview",
+      "category": "departments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["departments", "services", "overview", "specialities"],
+      "content": "CityCare Multispeciality Hospital (demo) organises care into the following departments: General Medicine (everyday illnesses, check-ups and referrals), Cardiology (heart-related consultations and diagnostics), Orthopedics (bones, joints and sports injuries), Pediatrics (care for infants, children and adolescents), Dermatology (skin, hair and nail conditions), ENT (ear, nose and throat), Gynecology (women's health), Ophthalmology (eye care), Neurology (nervous system) and Psychiatry (mental health support). Each department has its own team of consultants and dedicated OPD consultation slots that can be booked through this platform. For a first-time visit, General Medicine is a good starting point if you are unsure which department to choose — the physician can refer you onward if needed. This is sample/demo content created for a portfolio project and does not describe a real hospital."
+    },
+    {
+      "title": "Cardiology Department",
+      "slug": "cardiology-department",
+      "category": "departments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["cardiology", "heart", "department"],
+      "content": "The Cardiology department (demo) provides consultation for heart-related concerns such as chest discomfort, blood pressure review, palpitations and follow-up after cardiac procedures. Services typically include ECG, echocardiography and treadmill testing arranged through the diagnostics team. Please bring any previous reports, ECG strips or imaging CDs to your first appointment so the consultant has your history. Cardiology consultations are delivered by appointment only during OPD hours. Remember: this is general administrative information for a demo system — if you have chest pain or severe breathing difficulty, seek emergency care immediately rather than waiting for an appointment."
+    },
+    {
+      "title": "Orthopedics Department",
+      "slug": "orthopedics-department",
+      "category": "departments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["orthopedics", "ortho", "bones", "joints", "department"],
+      "content": "The Orthopedics department (demo) evaluates and manages bone, joint and muscle problems, including back pain, arthritis, sports injuries and fracture follow-up. X-ray and other imaging can be arranged on-site when the consultant requests them. For your first visit, bring any previous X-rays, MRI/CT reports and a list of current medications. Walk-in emergency trauma cases are handled by the casualty team; routine orthopedic opinions are by appointment through this booking system. This is sample/demo content for a portfolio project."
+    },
+    {
+      "title": "Pediatrics Department",
+      "slug": "pediatrics-department",
+      "category": "departments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["pediatrics", "paediatrics", "children", "department"],
+      "content": "The Pediatrics department (demo) looks after infants, children and adolescents for routine check-ups, vaccinations coordination, growth reviews and common childhood illnesses. Parents are encouraged to bring the child's vaccination record and any previous prescriptions to the appointment. One parent or guardian should accompany every child. Well-child visits and sick-child consultations are both bookable via the appointment system. For emergencies involving a child, go directly to the nearest emergency department instead of waiting for an OPD slot. Sample/demo content for a portfolio project."
+    },
+    {
+      "title": "Dermatology Department",
+      "slug": "dermatology-department",
+      "category": "departments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["dermatology", "skin", "department"],
+      "content": "The Dermatology department (demo) manages skin, hair and nail conditions such as rashes, acne, eczema, fungal infections and allergic skin reactions. Bring a list of any creams or tablets you are currently using, and avoid applying new topical products on the day of your consultation so the dermatologist can see the affected area clearly. Photographic records of a changing rash taken over time can help the consultant. This is general administrative information from a demo knowledge base, not medical advice."
+    },
+    {
+      "title": "ENT Department",
+      "slug": "ent-department",
+      "category": "departments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["ent", "ear", "nose", "throat", "department"],
+      "content": "The ENT department (demo) consults on ear, nose and throat concerns including hearing difficulty, recurrent tonsillitis, sinus problems, nosebleeds and voice changes. Endoscopic examination of the nose and throat may be performed during the visit. Please carry any previous ENT reports and hearing test results. Emergency airway or severe bleeding cases should go straight to emergency care. Sample/demo content for a portfolio project."
+    },
+    {
+      "title": "General Medicine Department",
+      "slug": "general-medicine-department",
+      "category": "departments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["general medicine", "physician", "opd", "department"],
+      "content": "The General Medicine department (demo) is the default entry point for most patients: fever, cough, infections, diabetes and blood-pressure review, routine health check-ups and referrals to other specialities. A general physician consultation is also useful when you are unsure which specialist you need. Carry a summary of any ongoing treatments and previous lab reports. Lab samples for routine tests are usually collected in the morning fasting window — check with the front desk when booking. Sample/demo content for a portfolio project; not medical advice."
+    },
+    {
+      "title": "Appointment Booking Policy",
+      "slug": "appointment-booking-policy",
+      "category": "appointments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["booking", "appointment", "policy", "slots"],
+      "content": "Booking policy (demo): Appointments can be booked online through this platform, by phone at the front desk, or in person. Each slot is 30 minutes and can be held by exactly one patient — the system prevents double booking at the database level. You will receive a unique booking ID (format HA-XXXXXX) when a booking is confirmed; keep it for all future changes. Arrive 15 minutes before your slot with a valid photo ID; late arrivals may be accommodated only if the consultant's schedule allows. Consultation fees shown in this demo are sample figures and are collected at the counter after the consultation. This policy is sample content created for a portfolio project and does not describe a real hospital."
+    },
+    {
+      "title": "Cancellation & Rescheduling Policy",
+      "slug": "cancellation-reschedule-policy",
+      "category": "appointments",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["cancel", "reschedule", "policy", "booking"],
+      "content": "Cancellation and rescheduling policy (demo): You can reschedule or cancel an appointment free of charge up to 2 hours before the slot starts, using the My Appointments page or the AI assistant (have your booking ID ready). Cancelling releases the slot immediately so other patients can book it. Rescheduling moves your booking to a new open slot and keeps the same booking ID; the system records how many times an appointment has been rescheduled. No-shows (missing an appointment without cancelling) are marked as such in your history. Repeated no-shows may require front-desk assistance for future bookings. This is sample/demo content for a portfolio project."
+    },
+    {
+      "title": "Documents to Bring to Your Appointment",
+      "slug": "documents-to-bring",
+      "category": "visiting",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["documents", "bring", "checklist", "reports", "id"],
+      "content": "Appointment checklist (demo): (1) A government-issued photo ID for the patient. (2) Your booking ID (HA-XXXXXX) or the confirmation shown in My Appointments. (3) Previous medical records related to the current concern — discharge summaries, prescriptions and test reports. (4) Imaging discs or films (X-ray, MRI, CT) if you have them. (5) A written list of medicines you currently take, including doses. (6) For children, the vaccination record. (7) Insurance or payment documents if you plan to claim. Carrying a compact folder with these items makes the first consultation faster and helps the doctor avoid repeat tests. Sample/demo content for a portfolio project."
+    },
+    {
+      "title": "Visiting Hours & Facilities",
+      "slug": "visiting-hours-facilities",
+      "category": "visiting",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["visiting", "hours", "facilities", "parking", "wifi", "pharmacy"],
+      "content": "Visiting hours and facilities (demo): OPD consultation runs 09:00–13:00 and 17:00–20:00 on weekdays and 09:00–13:00 on Saturdays; the hospital is closed on Sundays except for emergencies. General ward visiting hours are 16:00–18:00 daily with one attendant per patient. Facilities include an in-house pharmacy (open 24/7), a diagnostic lab (sample collection 07:00–11:00, fasting recommended for glucose tests), free surface parking for two-wheelers, paid multi-level parking for cars, free Wi-Fi in waiting areas, a cafeteria on the ground floor and wheelchair-accessible entrances. Ambulance and casualty services operate 24/7. All timings are sample content for a demo project."
+    },
+    {
+      "title": "Payments, Insurance & Fees FAQ",
+      "slug": "payment-insurance-faq",
+      "category": "billing",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["payment", "insurance", "fee", "billing", "cash", "card"],
+      "content": "Billing FAQ (demo): Which payment methods are accepted? Cash, UPI, credit/debit cards and net banking at the billing counter. Is the consultation fee shown in the app final? Fees shown on doctor profiles are sample figures for this demo; actual charges are confirmed at billing. Do you accept insurance? This demo system has no real insurance integration — for cashless claims the front desk would need to verify network eligibility, which is not implemented here. Are lab tests charged separately? Yes, diagnostics are billed separately after the consultant requests them. Can I get a receipt? Itemised receipts are issued at the counter for every payment. This is sample content for a portfolio project."
+    },
+    {
+      "title": "Contact & Location (Demo Hospital)",
+      "slug": "contact-information",
+      "category": "general",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["contact", "address", "phone", "email", "location", "directions"],
+      "content": "Contact information for CityCare Multispeciality Hospital (DEMO — fictional): Front desk: +91-80-0000-0000 (placeholder number, not a real line). Email: frontdesk@citycare.example (example domain, not a real mailbox). Address: 42, Sample Layout, Bengaluru, Karnataka 560001, India (illustrative address for a demo project). This hospital does not exist; no phone number or address here will connect you to a real provider. In a real deployment this document would carry the verified public address and phone of the partner facility. For a genuine medical emergency in India, dial 108 or go to the nearest emergency department."
+    },
+    {
+      "title": "Hand Hygiene & Infection Prevention (Public Reference)",
+      "slug": "hand-hygiene-infection-prevention",
+      "category": "patient_safety",
+      "source_type": "public_reference",
+      "source_url": "https://www.who.int/",
+      "tags": ["hygiene", "infection", "prevention", "handwashing", "safety"],
+      "content": "Hand hygiene is one of the most effective ways to prevent the spread of infections in healthcare settings. Public health guidance from the World Health Organization recommends cleaning hands at key moments: before touching a patient, before a clean procedure, after body-fluid exposure risk, after touching a patient and after touching patient surroundings. As a visitor or patient you can help by using the alcohol-based hand rub dispensers placed at entrances and ward corridors, washing hands with soap and water after using the restroom, and covering coughs with your elbow or a tissue. Source: World Health Organization public information — https://www.who.int/ (consult the site for the latest guidance). This document reproduces general public-health guidance only; it is not personal medical advice."
+    },
+    {
+      "title": "Medical Advice & Emergency Disclaimer",
+      "slug": "medical-emergency-disclaimer",
+      "category": "safety",
+      "source_type": "sample_content",
+      "source_url": null,
+      "tags": ["disclaimer", "emergency", "medical advice", "safety", "ai"],
+      "content": "Important safety notice for this demo platform: The AI assistant and all articles in this knowledge base provide general hospital information only. They do not provide medical diagnoses, prescriptions, treatment plans or emergency medical advice, and they are not a substitute for an in-person consultation with a qualified healthcare professional. If you or someone near you has chest pain, difficulty breathing, uncontrolled bleeding, severe burns, unconsciousness, or symptoms of stroke (face drooping, arm weakness, speech difficulty), treat it as an emergency: call your local emergency number (108 in India) or go to the nearest emergency department immediately — do not wait for an appointment or an AI reply. The doctors, fees and slots in this system are synthetic sample data for a portfolio project and are not real providers."
+    }
+  ]
+}

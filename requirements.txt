@@ -1,0 +1,31 @@
+# Hospital AI Assistant — runtime dependencies (pinned)
+# Python >= 3.10 tested on 3.11
+
+# --- Web / API ---
+fastapi==0.168.2
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+email-validator==2.4.0
+python-multipart==0.0.36
+
+# --- Database ---
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg2-binary==2.9.13
+
+# --- Auth / security ---
+PyJWT==2.15.1
+bcrypt==5.1.0
+
+# --- HTTP client (LLM API calls, frontend API calls) ---
+httpx==0.29.0
+
+# --- Data processing ---
+pandas==3.1.2
+
+# --- Vector retrieval ---
+chromadb==1.5.9
+
+# --- Frontend ---
+streamlit==1.68.0
